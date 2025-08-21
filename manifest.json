@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Time Shift",
+  "version": "1.0.0",
+  "description": "Automatically replaces 2025 with 2015 on YouTube pages",
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "*://*.youtube.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
